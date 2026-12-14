@@ -1,3 +1,7 @@
+少翻源代码 多去查文档
+
+
+
 # GSND5110 GP3
 
 Group project (GP3) for the GSND5110 course. The goal is a small, playable, demo-ready game within limited time. A complete end-to-end play loop comes first; polish comes second.
